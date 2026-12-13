@@ -145,7 +145,7 @@
 
 /* Faint illustrated envelope behind the Statusly PDF card. */
 .statusly-project .document{position:relative;isolation:isolate;overflow:hidden;background:#fff8fa;min-height:285px;display:flex;flex-direction:column;justify-content:center}
-.statusly-project .document::before{content:"";position:absolute;inset:0;z-index:-1;background:url('envelope-background.png') center/cover no-repeat;opacity:.25;pointer-events:none}
+.statusly-project .document::before{content:"";position:absolute;inset:0;z-index:-1;background:url('statusly-envelope-background.png') center/cover no-repeat;opacity:.25;pointer-events:none}
 
 /* Social profile icons below contact details. */
 .social-links{display:flex;align-items:center;gap:14px;margin-top:22px}
@@ -552,6 +552,16 @@ html {
     gap: 30px;
   }
 }
+
+/* Selected report pages and project context */
+.project-context { margin: 14px 0 0; font-size: 1.05rem; color: var(--muted); }
+.report-highlights { margin: 48px 0; max-width: 1200px; }
+.report-highlights > h2 { text-align: left; font-size: 2rem; margin: 0 0 24px; }
+.report-pages { display: grid; grid-template-columns: 1fr; gap: 30px; }
+.report-page { margin: 0; }
+.report-page img { display: block; width: 100%; height: auto; border: 1px solid #dfbfce; border-radius: 8px; }
+.report-page figcaption { padding: 12px 2px 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+
 </style><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='20' fill='%23f5dce5'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-family='Georgia' font-size='26' fill='%2378445d'%3EB%3C/text%3E%3C/svg%3E"></head><body>
 <header class="site-header">
 <nav class="site-nav" aria-label="Main navigation">
@@ -567,6 +577,7 @@ html {
 <a class="back-link" href="index.html#portfolio">← Portfolio Projects</a>
 <h1>From Setup To Care</h1>
 <p class="project-subtitle">Continuous Blood Pressure Monitoring Interface Redesign</p>
+<p class="project-context">Individual Project</p>
 <p class="project-disciplines"><em>Human Factors Research | UX Design | Usability Testing</em></p>
 <p class="project-description">This project focused on improving the usability of a medical monitoring system, from device setup to patient monitoring. I began by developing user profiles for healthcare professionals, analyzing their working environments, and mapping workflows for non-invasive finger cuff and invasive pressure monitoring. Through task analysis and use-related risk analysis, I identified potential difficulties and sources of user error.</p>
 <p class="project-description">Based on these findings, I designed three interactive prototypes exploring different approaches to setup guidance. I then conducted usability testing with three participants, analyzed the root causes of observed issues, and iteratively refined the interfaces based on user feedback. I later expanded the prototypes to include monitoring screens and ran follow-up testing to confirm the revisions addressed the identified usability issues, resulting in a more complete, user-centered experience.</p>

@@ -145,7 +145,7 @@
 
 /* Faint illustrated envelope behind the Statusly PDF card. */
 .statusly-project .document{position:relative;isolation:isolate;overflow:hidden;background:#fff8fa;min-height:285px;display:flex;flex-direction:column;justify-content:center}
-.statusly-project .document::before{content:"";position:absolute;inset:0;z-index:-1;background:url('envelope-background.png') center/cover no-repeat;opacity:.25;pointer-events:none}
+.statusly-project .document::before{content:"";position:absolute;inset:0;z-index:-1;background:url('statusly-envelope-background.png') center/cover no-repeat;opacity:.25;pointer-events:none}
 
 /* Social profile icons below contact details. */
 .social-links{display:flex;align-items:center;gap:14px;margin-top:22px}
@@ -390,6 +390,16 @@ html {
   }
 }
 
+
+/* Selected report pages and project context */
+.project-context { margin: 14px 0 0; font-size: 1.05rem; color: var(--muted); }
+.report-highlights { margin: 48px 0; max-width: 1200px; }
+.report-highlights > h2 { text-align: left; font-size: 2rem; margin: 0 0 24px; }
+.report-pages { display: grid; grid-template-columns: 1fr; gap: 30px; }
+.report-page { margin: 0; }
+.report-page img { display: block; width: 100%; height: auto; border: 1px solid #dfbfce; border-radius: 8px; }
+.report-page figcaption { padding: 12px 2px 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+
 </style><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='20' fill='%23f5dce5'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-family='Georgia' font-size='26' fill='%2378445d'%3EB%3C/text%3E%3C/svg%3E"></head><body>
 <header class="site-header">
 <nav class="site-nav" aria-label="Main navigation">
@@ -405,11 +415,14 @@ html {
 <a class="back-link" href="index.html#portfolio">← Portfolio Projects</a>
 <h1>What Draws Us In</h1>
 <p class="project-subtitle">Consumer Psychology I: Packaging and Advertising</p>
+<p class="project-context">Consumer Psychology Course Project</p>
 <p class="project-description">What catches our eye, and what do we take away from it? Drawing on my background in human factors psychology, I analyzed Diptyque’s Philosykos packaging and a lululemon campaign poster to explore how design choices guide attention, affect readability, and shape impressions of a brand. In both projects, I profiled the intended audience, evaluated the design from their perspective, and used that analysis to propose improvements.</p>
 <section class="key-insights" aria-labelledby="key-insights-title">
 <h2 id="key-insights-title">Key Insights</h2>
-<p>Packaging and advertising guide attention through visual hierarchy and readability. Evaluating those choices from the intended audience’s perspective reveals opportunities for clearer brand communication.</p>
+<p>I learned to evaluate packaging and advertising from the intended audience’s perspective, rather than relying on my own aesthetic preferences. Comparing Diptyque and lululemon helped me see how a design can attract attention while still leaving important information unclear.</p>
 </section>
+<section class="report-highlights"><h2>Diptyque — Selected Analysis</h2><div class="report-pages"><figure class="report-page"><img src="diptyque-page-11.png" alt="Diptyque — Selected Analysis — PDF page 11" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 11 — Fig imagery, functional information, and brand heritage.</figcaption></figure><figure class="report-page"><img src="diptyque-page-12.png" alt="Diptyque — Selected Analysis — PDF page 12" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 12 — Visual storytelling and missing scent information.</figcaption></figure><figure class="report-page"><img src="diptyque-page-13.png" alt="Diptyque — Selected Analysis — PDF page 13" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 13 — Typography, white space, and contrasting colors.</figcaption></figure></div></section><section class="report-highlights"><h2>lululemon — Selected Analysis</h2><div class="report-pages"><figure class="report-page"><img src="lululemon-page-7.png" alt="lululemon — Selected Analysis — PDF page 7" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 7 — Brand recognition, color, and visual focus.</figcaption></figure><figure class="report-page"><img src="lululemon-page-8.png" alt="lululemon — Selected Analysis — PDF page 8" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 8 — Slogan hierarchy and supporting brand messages.</figcaption></figure><figure class="report-page"><img src="lululemon-page-9.png" alt="lululemon — Selected Analysis — PDF page 9" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 9 — Lifestyle messaging and emotional connection.</figcaption></figure><figure class="report-page"><img src="lululemon-page-10.png" alt="lululemon — Selected Analysis — PDF page 10" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 10 — How outdoor placement supports audience reach.</figcaption></figure><figure class="report-page"><img src="lululemon-page-11.png" alt="lululemon — Selected Analysis — PDF page 11" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 11 — Limitations of exposure time, information, and next steps.</figcaption></figure></div></section>
+
 <div class="documents">
 <article class="document image-document diptyque-document"><span class="document-type">PDF</span><h2>Diptyque Packaging Analysis</h2><a href="diptyque-packaging-analysis-bella-liu.pdf" target="_blank" rel="noopener">View PDF ↗</a></article>
 <article class="document image-document lululemon-document"><span class="document-type">PDF</span><h2>Lululemon Poster Analysis</h2><a href="lululemon-poster-analysis-bella-liu.pdf" target="_blank" rel="noopener">View PDF ↗</a></article>

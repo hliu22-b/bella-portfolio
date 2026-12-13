@@ -145,7 +145,7 @@
 
 /* Faint illustrated envelope behind the Statusly PDF card. */
 .statusly-project .document{position:relative;isolation:isolate;overflow:hidden;background:#fff8fa;min-height:285px;display:flex;flex-direction:column;justify-content:center}
-.statusly-project .document::before{content:"";position:absolute;inset:0;z-index:-1;background:url('envelope-background.png') center/cover no-repeat;opacity:.25;pointer-events:none}
+.statusly-project .document::before{content:"";position:absolute;inset:0;z-index:-1;background:url('statusly-envelope-background.png') center/cover no-repeat;opacity:.25;pointer-events:none}
 
 /* Social profile icons below contact details. */
 .social-links{display:flex;align-items:center;gap:14px;margin-top:22px}
@@ -390,6 +390,16 @@ html {
   }
 }
 
+
+/* Selected report pages and project context */
+.project-context { margin: 14px 0 0; font-size: 1.05rem; color: var(--muted); }
+.report-highlights { margin: 48px 0; max-width: 1200px; }
+.report-highlights > h2 { text-align: left; font-size: 2rem; margin: 0 0 24px; }
+.report-pages { display: grid; grid-template-columns: 1fr; gap: 30px; }
+.report-page { margin: 0; }
+.report-page img { display: block; width: 100%; height: auto; border: 1px solid #dfbfce; border-radius: 8px; }
+.report-page figcaption { padding: 12px 2px 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+
 </style></head><body>
 <header class="site-header">
 <nav class="site-nav" aria-label="Main navigation">
@@ -402,8 +412,11 @@ html {
 </div>
 </nav>
 </header><main class="project-page consumer-project statusly-project"><a class="back-link" href="index.html#portfolio">← Portfolio Projects</a><h1>From Fine Print to First Steps</h1>
-<p class="project-subtitle">Statusly — A Visa and Policy Dashboard for International Students</p><p class="project-description">My teammates and I created an early prototype of Statusly for the Tufts University Productthon, where our project won second place. In interviews with eight international students, we heard how difficult it was to piece together visa information from school emails, government websites, and online forums. We used those insights to design a dashboard that would help students identify relevant updates, track deadlines, and figure out what to do next. I contributed to the project’s branding and am grateful to my teammates for their ideas and collaboration.</p>
+<p class="project-subtitle">Statusly — A Visa and Policy Dashboard for International Students</p>
+<p class="project-context">Tufts University Productthon · Group Project</p><p class="project-description">My teammates and I created an early prototype of Statusly for the Tufts University Productthon, where our project won second place. In interviews with eight international students, we heard how difficult it was to piece together visa information from school emails, government websites, and online forums. We used those insights to design a dashboard that would help students identify relevant updates, track deadlines, and figure out what to do next. I contributed to the project’s branding and am grateful to my teammates for their ideas and collaboration.</p>
 <section class="key-insights" aria-labelledby="key-insights-title">
 <h2 id="key-insights-title">Key Insights</h2>
-<p>Interviews with eight international students highlighted the difficulty of piecing together visa guidance across multiple sources. Statusly brings relevant updates, deadlines, and next steps into one dashboard concept.</p>
-</section><div class="documents"><article class="document"><span class="document-type">PDF</span><h2>Statusly</h2><a href="statusly.pdf" target="_blank" rel="noopener">View PDF ↗</a></article></div></main></body></html>
+<p>I learned how interviews can turn a broad problem into specific design priorities. Working with my teammates on Statusly helped me connect my branding contribution to a shared goal: making fragmented visa information easier for international students to navigate.</p>
+</section>
+<section class="report-highlights"><h2>From Initial Ideas to Current Design</h2><div class="report-pages"><figure class="report-page"><img src="statusly-page-8.png" alt="From Initial Ideas to Current Design — PDF page 8" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 8 — Initial ideation and wireframes.</figcaption></figure><figure class="report-page"><img src="statusly-page-9.png" alt="From Initial Ideas to Current Design — PDF page 9" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 9 — Current dashboard design.</figcaption></figure><figure class="report-page"><img src="statusly-page-10.png" alt="From Initial Ideas to Current Design — PDF page 10" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Page 10 — Additional screens from the current design.</figcaption></figure></div></section>
+<div class="documents"><article class="document"><span class="document-type">PDF</span><h2>Statusly</h2><a href="statusly.pdf" target="_blank" rel="noopener">View PDF ↗</a></article></div></main></body></html>

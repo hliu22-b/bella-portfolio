@@ -145,7 +145,7 @@
 
 /* Faint illustrated envelope behind the Statusly PDF card. */
 .statusly-project .document{position:relative;isolation:isolate;overflow:hidden;background:#fff8fa;min-height:285px;display:flex;flex-direction:column;justify-content:center}
-.statusly-project .document::before{content:"";position:absolute;inset:0;z-index:-1;background:url('envelope-background.png') center/cover no-repeat;opacity:.25;pointer-events:none}
+.statusly-project .document::before{content:"";position:absolute;inset:0;z-index:-1;background:url('statusly-envelope-background.png') center/cover no-repeat;opacity:.25;pointer-events:none}
 
 /* Social profile icons below contact details. */
 .social-links{display:flex;align-items:center;gap:14px;margin-top:22px}
@@ -390,6 +390,16 @@ html {
   }
 }
 
+
+/* Selected report pages and project context */
+.project-context { margin: 14px 0 0; font-size: 1.05rem; color: var(--muted); }
+.report-highlights { margin: 48px 0; max-width: 1200px; }
+.report-highlights > h2 { text-align: left; font-size: 2rem; margin: 0 0 24px; }
+.report-pages { display: grid; grid-template-columns: 1fr; gap: 30px; }
+.report-page { margin: 0; }
+.report-page img { display: block; width: 100%; height: auto; border: 1px solid #dfbfce; border-radius: 8px; }
+.report-page figcaption { padding: 12px 2px 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+
 </style></head><body>
 <header class="site-header">
 <nav class="site-nav" aria-label="Main navigation">
@@ -404,10 +414,11 @@ html {
 </header><main class="project-page consumer-project zara-project">
 <a class="back-link" href="index.html#portfolio">← Portfolio Projects</a>
 <h1>Beyond the Lookbook</h1>
-<p class="project-subtitle">Consumer Psychology II: Zara Website Redesign</p><p class="project-description">I redesigned Zara’s online shopping experience in Figma to make it easier to browse while preserving the brand’s editorial style. Drawing on human factors psychology, I identified where oversized imagery, crowded menus, and scattered product details made it harder for shoppers to find what they needed. I applied principles of selective attention and working memory to create a clearer visual hierarchy, make filters easier to spot, and group key product details so shoppers could compare options with less effort.</p>
+<p class="project-subtitle">Consumer Psychology II: Zara Website Redesign</p>
+<p class="project-context">Engineering Psychology Course Project</p><p class="project-description">I redesigned Zara’s online shopping experience in Figma to make it easier to browse while preserving the brand’s editorial style. Drawing on human factors psychology, I identified where oversized imagery, crowded menus, and scattered product details made it harder for shoppers to find what they needed. I applied principles of selective attention and working memory to create a clearer visual hierarchy, make filters easier to spot, and group key product details so shoppers could compare options with less effort.</p>
 <section class="key-insights" aria-labelledby="key-insights-title">
 <h2 id="key-insights-title">Key Insights</h2>
-<p>Editorial imagery can compete with the information shoppers need to browse and compare. The redesign makes filters easier to find and groups key product details to reduce the effort of searching.</p>
+<p>I learned to balance a brand’s visual identity with the information shoppers need to make decisions. Applying selective attention and working memory principles helped me turn a visually crowded shopping experience into a clearer browsing flow.</p>
 </section>
 <div class="zara-materials"><article class="document"><span class="document-type">PDF</span><h2>Project Brochure</h2><a href="project-brochure-bella-liu.pdf" target="_blank" rel="noopener">View PDF ↗</a></article>
 <section class="video-document" aria-labelledby="video-title"><h2 id="video-title">Website Demonstration</h2><video controls preload="metadata" playsinline aria-label="Zara website redesign demonstration"><source src="website-demonstration-bella-liu.mp4" type="video/mp4">Your browser does not support embedded video.</video><a class="video-link" href="website-demonstration-bella-liu.mp4" target="_blank" rel="noopener">Open video ↗</a></section></div></main></body></html>

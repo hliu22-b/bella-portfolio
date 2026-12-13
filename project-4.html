@@ -151,7 +151,7 @@
 
 /* Faint illustrated envelope behind the Statusly PDF card. */
 .statusly-project .document{position:relative;isolation:isolate;overflow:hidden;background:#fff8fa;min-height:285px;display:flex;flex-direction:column;justify-content:center}
-.statusly-project .document::before{content:"";position:absolute;inset:0;z-index:-1;background:url('envelope-background.png') center/cover no-repeat;opacity:.25;pointer-events:none}
+.statusly-project .document::before{content:"";position:absolute;inset:0;z-index:-1;background:url('statusly-envelope-background.png') center/cover no-repeat;opacity:.25;pointer-events:none}
 
 /* Social profile icons below contact details. */
 .social-links{display:flex;align-items:center;gap:14px;margin-top:22px}
@@ -396,6 +396,16 @@ html {
   }
 }
 
+
+/* Selected report pages and project context */
+.project-context { margin: 14px 0 0; font-size: 1.05rem; color: var(--muted); }
+.report-highlights { margin: 48px 0; max-width: 1200px; }
+.report-highlights > h2 { text-align: left; font-size: 2rem; margin: 0 0 24px; }
+.report-pages { display: grid; grid-template-columns: 1fr; gap: 30px; }
+.report-page { margin: 0; }
+.report-page img { display: block; width: 100%; height: auto; border: 1px solid #dfbfce; border-radius: 8px; }
+.report-page figcaption { padding: 12px 2px 0; color: var(--muted); font-size: 1rem; line-height: 1.5; }
+
 </style>
 </head>
 <body>
@@ -414,11 +424,14 @@ html {
 <a class="back-link" href="index.html#portfolio">← Portfolio Projects</a>
 <h1>More Than One Size</h1>
 <p class="project-subtitle">Consumer Psychology III: Brandy Melville Brand Research and Website Redesign</p>
+<p class="project-context">Individual Project</p>
 <p class="project-description">Inspired by the fashion trends I observed among my peers and my growing awareness of societal discussions surrounding body image and beauty standards, this interactive web design project explores how fashion marketing influences women's self-perception, clothing preferences, and purchasing decisions. By reimagining Brandy Melville's e-commerce website, I integrated interactive pop-ups, research findings, and visual narratives into the online shopping experience. Rather than discouraging consumers from purchasing, the design encourages them to critically reflect on the underlying messages of fashion marketing while maintaining their freedom of choice. Through the intersection of psychology, digital art, and interaction design, this project advocates for body diversity, authentic self-expression, and consumer autonomy.</p>
 <section class="key-insights" aria-labelledby="key-insights-title">
 <h2 id="key-insights-title">Key Insights</h2>
-<p>Fashion e-commerce communicates beauty standards alongside products. Research-informed pop-ups and visual narratives invite shoppers to reflect on those messages while preserving their freedom of choice.</p>
+<p>I learned that interaction design can create space for critical reflection while preserving users’ freedom of choice. Reimagining Brandy Melville’s website helped me connect psychology and digital art to questions about body image, self-expression, and fashion marketing.</p>
 </section>
+<section class="report-highlights"><h2>Website Highlights</h2><div class="report-pages"><figure class="report-page"><img src="brandy-page-3.png" alt="Website Highlights — PDF page 3" width="1600" height="1132" loading="lazy" decoding="async"><figcaption>Page 3 — Project concept: body image, fashion marketing, and freedom of choice.</figcaption></figure><figure class="report-page"><img src="brandy-page-4.png" alt="Website Highlights — PDF page 4" width="1600" height="1132" loading="lazy" decoding="async"><figcaption>Page 4 — Selected views of the interactive website design.</figcaption></figure><figure class="report-page"><img src="brandy-page-5.png" alt="Website Highlights — PDF page 5" width="1600" height="1132" loading="lazy" decoding="async"><figcaption>Page 5 — Additional views of the website experience.</figcaption></figure></div></section>
+
 <div class="zara-materials">
 <article class="document">
 <span class="document-type">PDF</span>
